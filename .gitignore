@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env/
+.env
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit and Jupyter
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+
+# Generated application history
+data/history.csv
+data/creditcard.csv
